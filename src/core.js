@@ -1,7 +1,7 @@
 // Pure logic shared by the formulas and the task pane. No Office API is touched here, so the
 // tests load this file as it is.
 (function (root) {
-  const VERSION = "0.1.0";
+  const VERSION = "1.0.0";
   const API = "https://ibanchecker.cash/api/v1/validate";
   const CACHE_MS = 6 * 60 * 60 * 1000;
   const PARALLEL = 10;
